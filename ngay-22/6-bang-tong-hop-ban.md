@@ -1,25 +1,25 @@
 # 6 · Bảng tổng hợp ngắn của cả bàn
 
-> Điền theo [Bài tập 2](../docs/06-table-pattern.md). Cả bàn chốt chung hai phần: **A** tổng hợp theo ngành, **B** kết luận bốn câu hỏi rút ra từ phần A. **Mỗi người** chép cả hai phần vào file này trong repo của mình.
-
-- Bàn số: <!-- Điền -->
-- Thành viên và ngành: <!-- Điền: Họ tên — ngành; Họ tên — ngành; … -->
+- Bàn số: 10
+- Thành viên và ngành: Đồng Văn Quyến — Mobility / autonomous driving · Nguyễn Ngọc Hiếu — Y tế
 
 ## A · Tổng hợp theo ngành
 
-Mỗi ngành trong bàn một dòng; hai người cùng ngành thì gộp chung một dòng. Thêm hoặc xóa dòng cho vừa số ngành.
-
 | Ngành | Mức độ high stakes | Harm hay lặp lại | Layer hay bắt đầu lỗi | Human in the loop hoặc guardrail |
 |---|---|---|---|---|
-| <!-- Điền: ngành (người mang) --> | <!-- Điền: Snapshot dòng 2 --> | <!-- Điền: harm lens trong case đã làm --> | <!-- Điền: Harm Map trường 4, ghi rõ nếu là giả thuyết --> | <!-- Điền: Snapshot dòng 4 --> |
-| <!-- Điền --> | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> |
-| <!-- Điền --> | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> |
+| Mobility / autonomous driving | Cao. Lỗi đánh lái, phanh hoặc tiếp quản có thể gây thương tích hay tử vong cho người trong xe và người đi đường. | Tổn hại thể chất đã xảy ra trong cả hai vụ. | **Giả thuyết: Model** ở khâu phân loại, dự đoán đường đi hoặc điều khiển hướng. **Safety system** góp phần tại khâu cảnh báo ở Uber và giám sát tài xế ở Tesla. | Nhóm an toàn duyệt điều kiện vận hành trước thử nghiệm. Khi xe chạy, theo dõi sự chú ý của người giám sát hoặc tài xế, cảnh báo đủ sớm và kiểm thử cơ chế giảm thiểu va chạm khi chưa có phản ứng. |
+| Y tế | Cao. Nội dung mạo danh bác sĩ có thể khiến người bệnh tự ý thay thuốc, trì hoãn điều trị hoặc dùng sản phẩm chưa được kiểm chứng. | Thông tin y tế sai lệch và mạo danh bác sĩ xuất hiện trong cả hai case. Nguy cơ tổn hại sức khỏe và mất tiền cũng xuất hiện, nhưng chưa có dữ liệu xác nhận số ca biến chứng. | **Giả thuyết: Safety system** ở khâu phát hiện mạo danh và kiểm duyệt nội dung y tế. **Giả thuyết: UX** ở khâu cảnh báo để người xem nhận biết nội dung tổng hợp. Các nguồn chưa công bố đủ chi tiết để xác định điểm lỗi kỹ thuật đầu tiên. | Nền tảng xác minh danh tính và duyệt quảng cáo sức khỏe rủi ro cao trước khi phân phối, gắn nhãn nội dung tổng hợp và xử lý báo cáo mạo danh. Bác sĩ hoặc dược sĩ thẩm định khuyến nghị trước khi người bệnh thay đổi điều trị. |
 
 ## B · Bốn câu hỏi
 
-| Câu hỏi | Kết luận của bàn | Case dẫn chứng |
+| Câu hỏi | Kết luận | Case dẫn chứng |
 |---|---|---|
-| Ngành nào high stakes hơn? | <!-- Điền --> | <!-- Điền: tên case (người — ngành) --> |
-| Harm nào hay lặp lại? | <!-- Điền --> | <!-- Điền --> |
-| Layer nào hay bắt đầu lỗi? | <!-- Điền --> | <!-- Điền --> |
-| Ngành nào cần human-in-the-loop hoặc guardrail chặt hơn? | <!-- Điền --> | <!-- Điền --> |
+| Ngành nào high stakes hơn? | **Cả hai ngành đều ở mức Cao.** Trong các case của bàn, Mobility đã ghi nhận tử vong và thương tích sau va chạm. Ở Y tế, đã có lời kể về việc thay thuốc kê đơn bằng mẹo tại nhà, còn hậu quả lâm sàng chưa được xác nhận. Bằng chứng hiện có cho thấy hậu quả thể chất trực tiếp rõ hơn ở Mobility trong các vụ được phân tích. | [Uber Tempe](3-case-1.md) và [Tesla Mountain View](4-case-2.md) (Quyến — Mobility) · [Bác sĩ AI giả trên YouTube tại Brazil](https://github.com/robyvn/K5-Track1-Day22-2A202603502-NguyenNgocHieu/blob/main/ngay-22/3-case-1.md) (Hiếu — Y tế) |
+| Harm nào hay lặp lại? | **Tổn hại sức khỏe và an toàn thể chất** là mối lo chung. Mobility đã có hậu quả thể chất được ghi nhận. Trong hai case Y tế, việc phát tán thông tin sai lệch và mạo danh chuyên gia đã xảy ra, còn thương tích hay biến chứng là nguy cơ. | [Uber Tempe](3-case-1.md) và [Tesla Mountain View](4-case-2.md) (Quyến — Mobility) · [Bác sĩ AI giả trên YouTube tại Brazil](https://github.com/robyvn/K5-Track1-Day22-2A202603502-NguyenNgocHieu/blob/main/ngay-22/3-case-1.md) và [Giả giọng bác sĩ để quảng cáo siro tại Thổ Nhĩ Kỳ](https://github.com/robyvn/K5-Track1-Day22-2A202603502-NguyenNgocHieu/blob/main/ngay-22/4-case-2.md) (Hiếu — Y tế) |
+| Layer nào hay bắt đầu lỗi? | **Safety system là lớp lặp lại rõ nhất khi xét khả năng ngăn sự cố leo thang.** Hai case Mobility cho thấy lỗ hổng cảnh báo hoặc giám sát. Hai case Y tế gợi ý cần xem xét kiểm duyệt và chống mạo danh ở lớp Safety system, cùng cách hiển thị cảnh báo ở lớp UX. Vị trí lỗi ban đầu ở Model trong Mobility và các lớp lỗi kỹ thuật của Y tế vẫn là giả thuyết. | [Uber Tempe](3-case-1.md) và [Tesla Mountain View](4-case-2.md) (Quyến — Mobility) · [Bác sĩ AI giả trên YouTube tại Brazil](https://github.com/robyvn/K5-Track1-Day22-2A202603502-NguyenNgocHieu/blob/main/ngay-22/3-case-1.md) và [Giả giọng bác sĩ để quảng cáo siro tại Thổ Nhĩ Kỳ](https://github.com/robyvn/K5-Track1-Day22-2A202603502-NguyenNgocHieu/blob/main/ngay-22/4-case-2.md) (Hiếu — Y tế) |
+| Ngành nào cần human-in-the-loop hoặc guardrail chặt hơn? | **Mobility cần phản ứng chặt hơn theo thời gian thực** vì người lái có thể chỉ có vài giây để can thiệp. **Y tế cần kiểm soát chặt trước khi nội dung được phát tán và trước khi người bệnh thay đổi điều trị**, với đội kiểm duyệt xử lý mạo danh và chuyên gia y tế thẩm định nội dung. | [Uber Tempe](3-case-1.md) và [Tesla Mountain View](4-case-2.md) (Quyến — Mobility) · [Bác sĩ AI giả trên YouTube tại Brazil](https://github.com/robyvn/K5-Track1-Day22-2A202603502-NguyenNgocHieu/blob/main/ngay-22/3-case-1.md) và [Giả giọng bác sĩ để quảng cáo siro tại Thổ Nhĩ Kỳ](https://github.com/robyvn/K5-Track1-Day22-2A202603502-NguyenNgocHieu/blob/main/ngay-22/4-case-2.md) (Hiếu — Y tế) |
+
+### Nguồn đối chiếu cho case Y tế
+
+- Brazil — [Thông báo của Bộ Y tế Brazil](https://www.gov.br/saude/pt-br/assuntos/noticias/2026/setembro/governo-notifica-google-e-cobra-remocao-de-videos-com-falsos-medicos-criados-por-ia) và [điều tra BBC News Brasil đăng lại trên O POVO](https://www.opovo.com.br/agencia/bbc/2026/12/02/google-e-multado-em-rs-2-mi-por-canais-com-falsos-medicos-de-ia-expostos-em-reportagens-da-bbc-news-brasil.html).
+- Thổ Nhĩ Kỳ — [Phỏng vấn bác sĩ Tevfik Özlü của hãng tin DHA](https://www.dha.com.tr/gundem/yapay-zekayla-profesorun-sesini-taklit-edip-sahte-surup-sattilar-2990624).
